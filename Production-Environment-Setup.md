@@ -1,6 +1,6 @@
 :warning: Do this as deployer :warning:
 
-#Installing dependencies for Ruby & Rails
+# Installing dependencies for Ruby & Rails
 
 ## Adding Node.js 10 repository
 ```
