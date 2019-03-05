@@ -22,4 +22,13 @@ monit reload
 monit summary
 ```
 
+# Add user deployer
+* Create user deployer with group set to `admin`. This ensures deployer gets root privileges.
+```bash 
+useradd -m -g admin -s /bin/bash deployer 
+```
+* Set password
+```bash 
+passwd deployer
+```
 
