@@ -31,4 +31,13 @@ useradd -m -g admin -s /bin/bash deployer
 ```bash 
 passwd deployer
 ```
-
+#Setup ssh keys for deployer
+```bash
+mkdir ~/.ssh
+chmod 700 ~/.ssh
+cd ~/.ssh
+touch authorized_keys
+chmod 600 authorized_keys
+vi authorized_keys
+```
+* Paste your public key into authorized_keys file
