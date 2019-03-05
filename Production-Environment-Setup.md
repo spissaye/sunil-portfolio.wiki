@@ -69,4 +69,7 @@ sudo ls /etc/nginx/conf.d/mod-http-passenger.conf
 passenger-config --ruby-command
 ```
 Copy paste the result of this command into the file mod-http-passenger.conf
-
+```
+sudo service nginx start
+```
+You should now be able to see the nginx welcome page. 
