@@ -49,7 +49,7 @@ rvm install ruby-2.6.1
 ```bash 
 rvm use ruby-2.6.1 --default
 ```
-#Install Nginx & Passenger
+# Install Nginx & Passenger
 
 ```
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 561F9B9CAC40B2F7
@@ -65,7 +65,7 @@ if [ ! -f /etc/nginx/modules-enabled/50-mod-http-passenger.conf ]; then sudo ln 
 sudo ls /etc/nginx/conf.d/mod-http-passenger.conf
 ```
 
-##Set passenger-ruby path in mod-http-passenger.conf
+## Set passenger-ruby path in mod-http-passenger.conf
 ```
 passenger-config --ruby-command
 ```
