@@ -74,3 +74,17 @@ Copy paste the result of this command into the file mod-http-passenger.conf
 sudo service nginx start
 ```
 You should now be able to see the nginx welcome page. 
+
+# Install ssl certs via Lets Encrypt certbot
+```
+sudo apt-get install software-properties-common
+sudo add-apt-repository universe
+sudo add-apt-repository ppa:certbot/certbot
+sudo apt-get update
+sudo apt-get install certbot python-certbot-nginx
+```
+
+## Create new cert only
+```
+sudo certbot --nginx certonly
+```
