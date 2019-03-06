@@ -93,4 +93,5 @@ sudo certbot --nginx certonly
 ```
 ssh-keygen -t rsa -b 4096 -C "sunil.pissaye@gmail.com"
 ```
+Leave the file names as default i.e id_rsa id_rsa.pub 
 Add the public key to github repository as deploy key.
