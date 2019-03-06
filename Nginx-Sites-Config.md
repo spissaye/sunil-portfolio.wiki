@@ -11,8 +11,8 @@ server {
   listen 443;
   server_name meetsunil.com;
 
-  access_log /opt/nginx/logs/meetsunil/access.log;
-  error_log /opt/nginx/logs/meetsunil/error.log;
+  access_log /var/log/nginx/meetsunil/access.log;
+  error_log /var/log/nginx/meetsunil/error.log;
 
   ssl on;
   ssl_certificate /etc/letsencrypt/live/meetsunil.com/fullchain.pem;
