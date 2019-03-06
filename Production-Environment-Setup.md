@@ -88,3 +88,9 @@ sudo apt-get install certbot python-certbot-nginx
 ```
 sudo certbot --nginx certonly
 ```
+
+# Create ssh keypair for github
+```
+ssh-keygen -t rsa -b 4096 -C "sunil.pissaye@gmail.com"
+```
+Add the public key to github repository as deploy key.
